@@ -1,0 +1,468 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{95BD9AC7-582D-4EE9-AB76-4B1B331650A4}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>SimulacroExamenReglas.My.MyApplication</StartupObject>
+    <RootNamespace>SimulacroExamenReglas</RootNamespace>
+    <AssemblyName>SimulacroExamenReglas</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkProfile />
+    <PublishUrl>D:\Simulador\Instalador Simulador Examen de Manejo v3\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ProductName>Simulador de examen de reglas</ProductName>
+    <PublisherName>SystemWordS</PublisherName>
+    <ApplicationRevision>4</ApplicationRevision>
+    <ApplicationVersion>3.0.0.4</ApplicationVersion>
+    <UseApplicationTrust>true</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>SimulacroExamenReglas.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>SimulacroExamenReglas.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>iconov3Sist.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>F1DB357B15D6D1A6F0F48424C6DFA604DE82CA1C</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>SimulacroExamenReglas_ClaveTemporal.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Net" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ApplicationEvents.vb" />
+    <Compile Include="Datos\dAjuste.vb" />
+    <Compile Include="Datos\dBalotario.vb" />
+    <Compile Include="Datos\dCategoria.vb" />
+    <Compile Include="Datos\dClase.vb" />
+    <Compile Include="Datos\dConexionMaestra.vb" />
+    <Compile Include="Datos\dCryptography.vb" />
+    <Compile Include="Datos\dEscuela.vb" />
+    <Compile Include="Datos\dPermiso.vb" />
+    <Compile Include="Datos\dPreguntas.vb" />
+    <Compile Include="Datos\dRol.vb" />
+    <Compile Include="Datos\dTema.vb" />
+    <Compile Include="Datos\dUsuario.vb" />
+    <Compile Include="Entidad\eAjuste.vb" />
+    <Compile Include="Entidad\eAlternativa.vb" />
+    <Compile Include="Entidad\eBalotario.vb" />
+    <Compile Include="Entidad\eCategoria.vb" />
+    <Compile Include="Entidad\eClase.vb" />
+    <Compile Include="Entidad\ePermiso.vb" />
+    <Compile Include="Entidad\eRol.vb" />
+    <Compile Include="Entidad\eTema.vb" />
+    <Compile Include="Entidad\eUsuario.vb" />
+    <Compile Include="Entidad\Grobales.vb" />
+    <Compile Include="Entidad\eEscuela.vb" />
+    <Compile Include="Logica\Clases\cFuncionesGlobales.vb" />
+    <Compile Include="Logica\Clases\lListItems.vb" />
+    <Compile Include="Negocio\nAjuste.vb" />
+    <Compile Include="Negocio\nBalotario.vb" />
+    <Compile Include="Negocio\nCategoria.vb" />
+    <Compile Include="Negocio\nClase.vb" />
+    <Compile Include="Negocio\nConexion.vb" />
+    <Compile Include="Negocio\nEscuela.vb" />
+    <Compile Include="Negocio\nPermiso.vb" />
+    <Compile Include="Negocio\nPregunta.vb" />
+    <Compile Include="Negocio\nRol.vb" />
+    <Compile Include="Negocio\nTema.vb" />
+    <Compile Include="Negocio\nUsuario.vb" />
+    <Compile Include="Presentacion\Configuracion\frmDataBase.Designer.vb">
+      <DependentUpon>frmDataBase.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Configuracion\frmDataBase.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Configuracion\frmConexionDB.Designer.vb">
+      <DependentUpon>frmConexionDB.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Configuracion\frmConexionDB.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Configuracion\frmMenuPrincipal.Designer.vb">
+      <DependentUpon>frmMenuPrincipal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Configuracion\frmMenuPrincipal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Configuracion\frmRegistrarSerial.Designer.vb">
+      <DependentUpon>frmRegistrarSerial.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Configuracion\frmRegistrarSerial.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmAjuste.Designer.vb">
+      <DependentUpon>frmAjuste.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmAjuste.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmBalotario.Designer.vb">
+      <DependentUpon>frmBalotario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmBalotario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmBalotarioDatos.Designer.vb">
+      <DependentUpon>frmBalotarioDatos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmBalotarioDatos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmCategoria.Designer.vb">
+      <DependentUpon>frmCategoria.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmCategoria.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmEscuela.Designer.vb">
+      <DependentUpon>frmEscuela.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmEscuela.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmNumOrden.Designer.vb">
+      <DependentUpon>frmNumOrden.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmNumOrden.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmOrden.Designer.vb">
+      <DependentUpon>frmOrden.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmOrden.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmPermiso.Designer.vb">
+      <DependentUpon>frmPermiso.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmPermiso.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmRol.Designer.vb">
+      <DependentUpon>frmRol.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmRol.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmUsuario.Designer.vb">
+      <DependentUpon>frmUsuario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmUsuario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Otros\frmAcercaDe.Designer.vb">
+      <DependentUpon>frmAcercaDe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Otros\frmAcercaDe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Otros\frmAcercaDeSerial.Designer.vb">
+      <DependentUpon>frmAcercaDeSerial.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Otros\frmAcercaDeSerial.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Otros\frmIniciarSesion.Designer.vb">
+      <DependentUpon>frmIniciarSesion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Otros\frmIniciarSesion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Simulacro\frmPuntajeFinal.Designer.vb">
+      <DependentUpon>frmPuntajeFinal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Simulacro\frmPuntajeFinal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmTema.Designer.vb">
+      <DependentUpon>frmTema.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Data\frmTema.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Simulacro\frmBienvenido.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\Simulacro\frmBienvenido.Designer.vb">
+      <DependentUpon>frmBienvenido.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Logica\Clases\MyRadioButton.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Presentacion\Simulacro\frmPreguntas.Designer.vb">
+      <DependentUpon>frmPreguntas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\Simulacro\frmPreguntas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Presentacion\Configuracion\frmDataBase.resx">
+      <DependentUpon>frmDataBase.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Configuracion\frmConexionDB.resx">
+      <DependentUpon>frmConexionDB.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Configuracion\frmMenuPrincipal.resx">
+      <DependentUpon>frmMenuPrincipal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Configuracion\frmRegistrarSerial.resx">
+      <DependentUpon>frmRegistrarSerial.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Data\frmAjuste.resx">
+      <DependentUpon>frmAjuste.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Data\frmBalotario.resx">
+      <DependentUpon>frmBalotario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Data\frmBalotarioDatos.resx">
+      <DependentUpon>frmBalotarioDatos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Data\frmCategoria.resx">
+      <DependentUpon>frmCategoria.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Data\frmEscuela.resx">
+      <DependentUpon>frmEscuela.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Data\frmNumOrden.resx">
+      <DependentUpon>frmNumOrden.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Data\frmOrden.resx">
+      <DependentUpon>frmOrden.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Data\frmPermiso.resx">
+      <DependentUpon>frmPermiso.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Data\frmRol.resx">
+      <DependentUpon>frmRol.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Data\frmUsuario.resx">
+      <DependentUpon>frmUsuario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Otros\frmAcercaDe.resx">
+      <DependentUpon>frmAcercaDe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Otros\frmAcercaDeSerial.resx">
+      <DependentUpon>frmAcercaDeSerial.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Otros\frmIniciarSesion.resx">
+      <DependentUpon>frmIniciarSesion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Simulacro\frmPuntajeFinal.resx">
+      <DependentUpon>frmPuntajeFinal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Data\frmTema.resx">
+      <DependentUpon>frmTema.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Simulacro\frmBienvenido.resx">
+      <DependentUpon>frmBienvenido.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Presentacion\Simulacro\frmPreguntas.resx">
+      <DependentUpon>frmPreguntas.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Resources\flecha_siguiente.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5.2 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\flecha_atras.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\configuracion.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\prueba.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\licencia_de_conducir.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="ConnectionString.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="DB_ExamenReglas_v3.accdb" />
+    <Content Include="iconoSist.ico" />
+    <Content Include="iconov3Sist.ico" />
+    <None Include="Resources\icono.png" />
+    <None Include="Resources\informacion.png" />
+    <None Include="Resources\Iniciar Sesion.png" />
+    <None Include="Resources\circulo_desaprobado.png" />
+    <None Include="Resources\circulo_aprobado.png" />
+    <None Include="Resources\circulo_verde_lista.png" />
+    <None Include="Resources\circulo_rojo_lista.png" />
+    <None Include="Resources\circulo_transparente.png" />
+    <None Include="Resources\postulante.png" />
+    <None Include="Resources\Nota_Final.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <PublishFile Include="ConnectionString.xml">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
